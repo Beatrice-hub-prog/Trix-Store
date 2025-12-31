@@ -1,0 +1,70 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header{
+    /*background-color: hsl(352, 16%, 64%);*/
+    
+    padding: 1em;
+    text-align: center;
+}
+main{
+    display: flex;
+    justify-content: center;
+}
+.contact-form{
+    max-height: 110vh;
+    margin: 50px;
+    width: 100vh;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: flex;
+}
+.contact-form, img {
+    height: 100%;
+}
+.contact-form1{
+    font-size: 15px;
+    padding: 2rem;
+    width: 110%;
+    
+}
+.button{
+    background-color: pink;
+    height: 40px;
+    width: 110px;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+.button:hover{
+    box-shadow: 0 0 1px 1px rgb(189, 140, 148);
+}
+label{
+    display: block;
+    margin-bottom: 10px;
+}
+
+input[type="text"],input[type="email"],textarea{
+    width: 100%;
+    cursor: pointer;
+    height: 100%;
+    /* padding: 1px; */
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+input[type="text"],input[type="email"],textarea{
+        padding: 1px;
+        text-indent: 4px;
+    }
+/*footer p{
+    text-align: center;
+}*/
+.contact-form h2{
+    text-align: center;
+}
+.nav-title a{
+    color: white;
+}  
